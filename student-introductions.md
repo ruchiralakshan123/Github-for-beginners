@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### Ruchira Lakshan
+- **GitHub Username:** @ruchiralaksha123
+- **Location:** Sri Lanka
+- **Background:** Computer Science undergraduate at SLIIT with experience in Full-Stack Web Development using React, Spring Boot, PostgreSQL, and AWS.
+- **Learning Goals:** Improve GitHub collaboration skills, master Git workflows, and contribute to open-source projects.
+- **Fun Fact:** I enjoy building real-world software projects, including sustainability and agri-finance platforms.
+- **Date Added:** June 16, 2026
 
 
